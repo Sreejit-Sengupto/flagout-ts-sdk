@@ -1,0 +1,32 @@
+{
+  "name": "flagout",
+  "version": "1.1.0",
+  "description": "Type-safe TypeScript SDK for Flagout Feature Flag as a Service  ",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "publish:patch": "npm version patch && npm publish --access public",
+    "publish:minor": "npm version minor && npm publish --access public",
+    "publish:major": "npm version major && npm publish --access public"
+  },
+  "keywords": [
+    "feature-flags",
+    "flagout",
+    "typescript",
+    "sdk"
+  ],
+  "files": [
+    "dist"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
